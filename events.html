@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">EventHub</h2>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registrations.html">Register</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section class="container">
+    <h1>Explore Events</h1>
+    <p>Find and register for your favourite events.</p>
+
+    <div class="filter-bar">
+        <input type="text" id="searchInput"
+               placeholder="Search event name..."
+               onkeyup="filterEvents()">
+
+        <select id="categoryFilter" onchange="filterEvents()">
+            <option value="All">All Categories</option>
+            <option value="Technical Workshop">Technical Workshop</option>
+            <option value="Seminar">Seminar</option>
+            <option value="Coding Competition">Coding Competition</option>
+            <option value="Cultural Event">Cultural Event</option>
+            <option value="Career Development">Career Development</option>
+        </select>
+    </div>
+
+    <p id="eventCount"></p>
+
+    <div id="eventList" class="event-grid"></div>
+</section>
+
+<div id="detailsModal" class="modal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeDetails()">X</button>
+        <div id="detailsContent"></div>
+    </div>
+</div>
+
+<footer>
+    <h3>EventHub</h3>
+    <p>Email: events@example.edu</p>
+    <p>© 2026 EventHub</p>
+</footer>
+
+<script src="js/events.js"></script>
+
+<script>
+    displayEvents();
+</script>
+
+</body>
+</html>
